@@ -2,9 +2,9 @@
 
 PRISM is a local workspace for mathematics and academic research. Write Markdown and LaTeX notes, review them with spaced repetition, and read or annotate PDFs from arXiv and your own Library. Connect notes, source excerpts, proof attempts, and results to research questions, then bring next actions into Dashboard.
 
-Version 0.3.9 is available for Apple silicon Macs, Intel Macs and Windows x64, with in-app update support on all three platforms.
+Version 0.3.10 is available for Apple silicon Macs, Intel Macs and Windows x64, with in-app update support on all three platforms.
 
-[Download for Apple silicon](https://github.com/Sam-superlab/prism/releases/download/v0.3.9/PRISM-macOS-arm64.zip) · [Download for Intel Mac](https://github.com/Sam-superlab/prism/releases/download/v0.3.9/PRISM-macOS-x64.zip) · [Download for Windows](https://github.com/Sam-superlab/prism/releases/download/v0.3.9/PRISM-Windows-x64.zip) · [Release notes](https://github.com/Sam-superlab/prism/releases/tag/v0.3.9) · [Website](https://sam-superlab.github.io/prism/)
+[Download for Apple silicon](https://github.com/Sam-superlab/prism/releases/download/v0.3.10/PRISM-macOS-arm64.zip) · [Download for Intel Mac](https://github.com/Sam-superlab/prism/releases/download/v0.3.10/PRISM-macOS-x64.zip) · [Download for Windows](https://github.com/Sam-superlab/prism/releases/download/v0.3.10/PRISM-Windows-x64.zip) · [Release notes](https://github.com/Sam-superlab/prism/releases/tag/v0.3.10) · [Website](https://sam-superlab.github.io/prism/)
 
 ## Install
 
@@ -48,7 +48,11 @@ The Dashboard checklist walks through creating a note, making a review card, and
 
 ## Editors, study workspaces and appearance
 
-Open **Editors** in the sidebar, then open **LaTeX workbench**. Visual and Code views edit the same TeX source. Visual mode displays supported headings, emphasis, equations and formulas, and a formula opens for editing when clicked. Ordinary text can include special characters such as `%`, `$`, `&` and `_` safely; formula editing and Code view retain raw TeX. Custom commands retain their source representation. Use the compiled PDF for exact typesetting.
+Open **Editors** in the sidebar, then choose **LaTeX editor** or **Markdown editor**. Visual and Code views edit the same TeX source. Visual mode displays supported headings, emphasis, equations and formulas, and a formula opens for editing when clicked. Ordinary text can include special characters such as `%`, `$`, `&` and `_` safely; formula editing and Code view retain raw TeX. Custom commands retain their source representation. Use the compiled PDF for exact typesetting.
+
+Use **Ω** for searchable formula templates, symbols, and a matrix builder. Visual formulas open directly in the text with a live preview. The keyboard icon in each editor lists its shortcuts, including formatting, find/replace, and math insertion. On Mac, math uses **Control+M** or **Control+Shift+M**; standalone documents save with **Command+S**. Windows uses the corresponding Control shortcuts.
+
+Closing an edited LaTeX document offers **Save and close**, **Don’t Save**, **Close, keep recovery copy**, and **Keep editing**. Don’t Save removes only this window’s unsaved draft and retains previously saved documents and other recovery copies.
 
 On macOS, local compilation requires a TeX Live or MacTeX installation with pdfLaTeX or XeLaTeX. Windows supports local editing and TeX/BibTeX export. Its compiler status explains the current availability.
 
