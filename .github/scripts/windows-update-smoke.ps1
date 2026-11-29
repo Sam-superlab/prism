@@ -185,6 +185,19 @@ try {
   }
   if (-not $appearanceReady) { throw 'The appearance test setup failed.' }
 
+  # Seed the established local-preview canvas path with synthetic linked content.
+  $userId = (Read-Api '/me').id
+  $canvasId = [guid]::NewGuid().ToString()
+  $canvasDirectory = Join-Path $PrismProfile "workspace/workspace-folders/$userId"
+  New-Item -ItemType Directory -Path $canvasDirectory -Force | Out-Null
+  $canvas = @{
+    id=$canvasId; title='Synthetic update canvas'; version=3; updatedAt=[DateTime]::UtcNow.ToString('o')
+    nodes=@(@{ id=[guid]::NewGuid().ToString(); kind='note'; title='Original local board note'
+      text='Synthetic canvas source.'; x=80; y=80; color='violet'; links=@(@{ href="/knowledge/$noteId"; label='Original source' }) })
+    edges=@()
+  }
+  [IO.File]::WriteAllText((Join-Path $canvasDirectory 'canvases.json'), (ConvertTo-Json -InputObject @($canvas) -Depth 10), $Utf8)
+
   # Alter a signature while retaining a valid envelope. The installed program must stay intact.
   $badEnvelope = $SignedManifest | ConvertFrom-Json
   $signature = [Convert]::FromBase64String($badEnvelope.signature)
@@ -228,11 +241,23 @@ try {
   $installed = Wait-UpdateState 'installed'
   $updated = Wait-Ready $TargetVersion $oldPid
   Visit-Companion
+  $latex = Read-Api '/local-latex/status'
+  if ($latex.available -ne $false -or @($latex.engines).Count -ne 0 -or
+      $latex.message -notmatch 'macOS with TeX Live or MacTeX') {
+    throw 'Windows must explain the local LaTeX compiler limitation without sending document content.'
+  }
   if (Test-Path -LiteralPath $RouteCache) { throw 'The updated companion wrote a cache into the installation.' }
   $restoredPdf = Join-Path $WorkspaceRoot 'restored-fixture.pdf'
   Invoke-WebRequest -Uri "$script:Origin/api/v1/research/attachments/$attachmentId/download" -WebSession $script:Session -OutFile $restoredPdf
   if ((Get-FileHash -LiteralPath $restoredPdf -Algorithm SHA256).Hash.ToLowerInvariant() -ne $pdfHash) {
     throw 'The original PDF bytes changed during installation.'
+  }
+  $canvases = @((Read-Api '/study-canvases').items)
+  $restoredCanvas = $canvases | Where-Object { $_.id -eq $canvasId }
+  if (-not $restoredCanvas -or $restoredCanvas.version -ne 3 -or
+      $restoredCanvas.nodes[0].text -ne 'Synthetic canvas source.' -or
+      $restoredCanvas.nodes[0].links[0].href -ne "/knowledge/$noteId") {
+    throw 'The local study canvas or its original source link changed during installation.'
   }
   $restored = Read-Api "/knowledge-items/$noteId"
   $marks = Read-Api "/research/reference-pdfs/$attachmentId/annotations"
@@ -259,7 +284,7 @@ try {
   Trigger-Update
   $currentState = Wait-UpdateState 'current'
   Stop-Prism
-  Write-Output "Windows in-app update $($initial.version) -> $TargetVersion passed. Invalid signatures and corrupted downloads were rejected. The native app relaunched with its synthetic note, knowledge link, PDF attachment, annotation, backlink, review setting, Dark appearance, and font size preserved. The next check reported current."
+  Write-Output "Windows in-app update $($initial.version) -> $TargetVersion passed. Invalid signatures and corrupted downloads were rejected. The native app relaunched with its synthetic note, knowledge link, PDF attachment, annotation, backlink, local study canvas and source links, review setting, Dark appearance, and font size preserved. The next check reported current."
 } finally {
   $env:PRISM_WINDOWS_SMOKE_DIR = $PreviousSmokeDir
   $env:PRISM_WINDOWS_UPDATE_TEST_FEED = $PreviousFeed
