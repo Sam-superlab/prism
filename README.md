@@ -2,9 +2,9 @@
 
 PRISM is a local workspace for mathematics and academic research. Write Markdown and LaTeX notes, review them with spaced repetition, and read or annotate PDFs from arXiv and your own Library. Connect notes, source excerpts, proof attempts, and results to research questions, then bring next actions into Dashboard.
 
-New desktop updates are released for Apple silicon Macs. The most recent Intel Mac and Windows builds remain available below.
+Version 0.3.9 is available for Apple silicon Macs, Intel Macs and Windows x64, with in-app update support on all three platforms.
 
-[Download for Apple silicon](https://github.com/Sam-superlab/prism/releases/download/v0.3.8/PRISM-macOS-arm64.zip) · [Download for Intel Mac](https://github.com/Sam-superlab/prism/releases/download/v0.3.5/PRISM-macOS-x64.zip) · [Download for Windows](https://github.com/Sam-superlab/prism/releases/download/v0.3.5/PRISM-Windows-x64.zip) · [Release notes](https://github.com/Sam-superlab/prism/releases/tag/v0.3.8) · [Website](https://sam-superlab.github.io/prism/)
+[Download for Apple silicon](https://github.com/Sam-superlab/prism/releases/download/v0.3.9/PRISM-macOS-arm64.zip) · [Download for Intel Mac](https://github.com/Sam-superlab/prism/releases/download/v0.3.9/PRISM-macOS-x64.zip) · [Download for Windows](https://github.com/Sam-superlab/prism/releases/download/v0.3.9/PRISM-Windows-x64.zip) · [Release notes](https://github.com/Sam-superlab/prism/releases/tag/v0.3.9) · [Website](https://sam-superlab.github.io/prism/)
 
 ## Install
 
@@ -46,6 +46,20 @@ Pip helps you choose subjects and arXiv research areas by name, then opens your 
 
 The Dashboard checklist walks through creating a note, making a review card, and completing the first review. The example stays temporary until you select **Keep this example**.
 
+## Editors, study workspaces and appearance
+
+Open **Editors** in the sidebar, then open **LaTeX workbench**. Visual and Code views edit the same TeX source. Visual mode displays supported headings, emphasis, equations and formulas, and a formula opens for editing when clicked. Ordinary text can include special characters such as `%`, `$`, `&` and `_` safely; formula editing and Code view retain raw TeX. Custom commands retain their source representation. Use the compiled PDF for exact typesetting.
+
+On macOS, local compilation requires a TeX Live or MacTeX installation with pdfLaTeX or XeLaTeX. Windows supports local editing and TeX/BibTeX export. Its compiler status explains the current availability.
+
+Open **Study Workspace** from the sidebar or the compact button in the PDF toolbar. Move and connect notes or excerpts beside the PDF. Adding a selected passage retains its original page and annotation link.
+
+In **Settings → Appearance**, choose the default Prism palette or the new Linen, Grove, Slate and Dusk palettes. Each follows Light, Dark or Automatic appearance. The existing accent, font, reduced-motion and contrast controls apply alongside the palette.
+
+Open **Settings → Getting Started → Browse all guides** for 13 guides in English, Chinese or Japanese, including Visual LaTeX, Markdown and appearance.
+
+LaTeX projects and study boards are stored locally and are preserved when updating. Export LaTeX source separately. The legacy data export covers Knowledge and literature, so save a board's notes to Knowledge when you need that format.
+
 ## Study and planning
 
 - Write Markdown and LaTeX notes and organize them by subject and chapter.
@@ -83,3 +97,5 @@ Workspaces are stored separately from the program. Notes, review history, and pr
 - Windows workspace — the PRISM Desktop folder in your Windows application-data directory.
 
 This public repository contains the download website, update feed, and release-verification tooling. Download packages start with a fresh workspace. Personal notes, databases, exports, and API keys are excluded.
+
+Cloud sync, hosted accounts, production payments and cloud AI are outside this desktop release.

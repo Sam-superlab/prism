@@ -7,15 +7,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>PRISM for macOS updates.</description>
     <language>en</language>
     <item>
-      <title>PRISM 0.3.5</title>
-      <pubDate>Mon, 16 Nov 2026 13:41:39 GMT</pubDate>
-      <sparkle:version>0.3.5</sparkle:version>
-      <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
+      <title>PRISM 0.3.9</title>
+      <pubDate>Sun, 29 Nov 2026 15:38:06 GMT</pubDate>
+      <sparkle:version>0.3.9</sparkle:version>
+      <sparkle:shortVersionString>0.3.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.5.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/Sam-superlab/prism/releases/download/v0.3.5/PRISM-macOS-x64.zip" sparkle:edSignature="T/O70sP2LhX4TGkpaQUZGoIyBcZvKK857HtzzeBKWA+NFcdHBJWusDBm7GJSRF6U8tbO0oJPppuPcjtQ4ytZDA==" length="178114803" type="application/octet-stream"></enclosure>
+      <description><![CDATA[<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<style>
+:root{color-scheme:light dark}body{font:13px/1.6 -apple-system,BlinkMacSystemFont,sans-serif;color:#24242c;background:transparent;margin:18px 20px;overflow-wrap:anywhere}
+h1{font-size:17px;line-height:1.35;letter-spacing:-.3px;margin:0 0 14px}h2{font-size:13px;line-height:1.45;margin:19px 0 6px}p{margin:7px 0 12px}ul{margin:6px 0 14px;padding-left:20px}li{padding:3px 0}
+@media(prefers-color-scheme:dark){body{color:#f0eef7}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style></head><body><h1>Version 0.3.9</h1><p>What&#39;s new in PRISM</p>
+<h2>Visual LaTeX</h2>
+<ul><li>Open Editors in the sidebar, then open LaTeX workbench to write local LaTeX documents. Visual and Code views share the same editable TeX source.</li><li>Work with rendered headings, emphasis and formulas. Edit a formula, use the document outline and add source snapshots or bibliography entries.</li><li>Enter ordinary text with special characters such as %, $, &amp; and _ safely. Formula editing and Code view retain raw TeX.</li><li>Compile with locally installed TeX Live or MacTeX on macOS. Custom commands and unsupported TeX remain available in Code view.</li></ul>
+<h2>Connected study workspace</h2>
+<ul><li>Open Study Workspace from the sidebar or the compact PDF toolbar.</li><li>Arrange movable notes and PDF excerpts, and follow an excerpt back to its original page and annotation.</li></ul>
+<h2>Appearance and guides</h2>
+<ul><li>Choose the new Linen, Grove, Slate or Dusk palettes, or keep the original Prism appearance. Palettes follow Light, Dark or Automatic mode.</li><li>Open Settings → Getting Started → Browse all guides for 13 local guides in English, Chinese or Japanese, including the editors, PDF study workflow and appearance settings.</li></ul>
+<p>LaTeX documents and study canvases are stored locally. Export LaTeX source separately and save canvas content to Knowledge when you need the legacy data export.</p>
+<p>Your notes, PDF attachments, annotations, links, review progress and settings stay in your workspace. Automatic installation remains off unless you enable it. This release does not enable cloud sync, hosted accounts, payments or cloud AI.</p></body></html>]]></description>
+      <enclosure url="https://github.com/Sam-superlab/prism/releases/download/v0.3.9/PRISM-macOS-x64.zip" sparkle:edSignature="Hp9V5V2jnjX8C98GtXp4RKysQj1Y+p1LK28rAA9LNQVAPP6yz2nu+QbGrJyxaDv9u7P6qtVZf+6lX+4UMcbWBQ==" length="82373986" type="application/octet-stream"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: pFbZZjnwH1eSFGoCQSyutv823lRdXPZ6cHn1Gk2vQkuyG0DsSwwMEQC0uyZa00BxXkoz4uxFEUCJxvp/mVMlBg==
-length: 1166
+edSignature: l0I6MryInH24OY23nUDkQUOwCCn6e5ntn7gxdS5J7ssAhBSRjUUrYuLdrf6c66+t6mIVMxs6GRodzF98POUNBA==
+length: 3660
 -->
