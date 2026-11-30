@@ -40,32 +40,6 @@ if (repository) {
 }
 
 // The landing-page examples stay in memory and never send workspace data.
-const demoTabs = [...document.querySelectorAll('[data-demo]')];
-function selectDemo(tab, moveFocus = false) {
-  for (const candidate of demoTabs) {
-    const active = candidate === tab;
-    candidate.setAttribute('aria-selected', String(active));
-    candidate.tabIndex = active ? 0 : -1;
-    document.getElementById(candidate.getAttribute('aria-controls')).hidden = !active;
-  }
-  for (const item of document.querySelectorAll('[data-nav]')) {
-    item.classList.toggle('active', item.dataset.nav === tab.dataset.demo);
-  }
-  if (moveFocus) tab.focus();
-}
-for (const [index, tab] of demoTabs.entries()) {
-  tab.addEventListener('click', () => selectDemo(tab));
-  tab.addEventListener('keydown', (event) => {
-    let next;
-    if (event.key === 'ArrowRight') next = (index + 1) % demoTabs.length;
-    if (event.key === 'ArrowLeft') next = (index + demoTabs.length - 1) % demoTabs.length;
-    if (event.key === 'Home') next = 0;
-    if (event.key === 'End') next = demoTabs.length - 1;
-    if (next === undefined) return;
-    event.preventDefault();
-    selectDemo(demoTabs[next], true);
-  });
-}
 const revealButton = document.getElementById('reveal-answer');
 const answer = document.getElementById('review-answer');
 revealButton.addEventListener('click', () => {

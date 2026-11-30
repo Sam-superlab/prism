@@ -13,8 +13,9 @@
   <meta property="og:type" content="website">
   <title>PRISM · Your research, in a new light.</title>
   <link rel="icon" href="./prism-mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./links.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=workspace-demo-1">
+  <script src="./links.js?v=workspace-demo-1" defer></script>
+  <script src="./workspace-demo.js?v=workspace-demo-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -36,40 +37,36 @@
       </div>
       <div class="showcase" id="workspace">
         <div class="demo-tabs" role="tablist" aria-label="Explore a sample workspace">
+          <button id="tab-dashboard" role="tab" aria-selected="false" aria-controls="demo-dashboard" tabindex="-1" data-demo="dashboard">Dashboard</button>
           <button id="tab-knowledge" role="tab" aria-selected="true" aria-controls="demo-knowledge" tabindex="0" data-demo="knowledge">Knowledge</button>
           <button id="tab-reader" role="tab" aria-selected="false" aria-controls="demo-reader" tabindex="-1" data-demo="reader">PDF Reader</button>
           <button id="tab-board" role="tab" aria-selected="false" aria-controls="demo-board" tabindex="-1" data-demo="board">Study Workspace</button>
+          <button id="tab-research" role="tab" aria-selected="false" aria-controls="demo-research" tabindex="-1" data-demo="research">Research</button>
         </div>
-        <div class="app-window">
-          <div class="app-chrome"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Linear algebra</span><span class="chrome-label">PRISM</span></div>
+        <div class="app-window" id="interactive-workspace">
+          <div class="app-chrome"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Linear algebra</span><span class="chrome-label">LIVE DEMO</span></div>
           <div class="app-layout">
-            <aside class="app-sidebar" aria-label="Illustrated sidebar">
+            <nav class="app-sidebar" aria-label="Demo workspace navigation">
               <div class="mini-brand"><img src="./prism-mark.svg" width="25" height="25" alt=""> My workspace</div>
-              <span class="sidebar-item"><span aria-hidden="true">◷</span> Dashboard</span>
-              <span class="sidebar-item demo-nav active" data-nav="knowledge"><span aria-hidden="true">▤</span> Knowledge</span>
-              <span class="sidebar-item demo-nav" data-nav="reader"><span aria-hidden="true">▧</span> PDF Reader</span>
-              <span class="sidebar-item demo-nav" data-nav="board"><span aria-hidden="true">⌘</span> Study Workspace</span>
-              <span class="sidebar-item"><span aria-hidden="true">◇</span> Research</span>
-              <div class="sidebar-bottom"><span class="avatar">P</span><span>Personal workspace<small>Saved on this device</small></span></div>
-            </aside>
+              <button class="sidebar-item" data-view="dashboard"><span aria-hidden="true">◷</span> Dashboard</button>
+              <button class="sidebar-item active" data-view="knowledge" aria-current="page"><span aria-hidden="true">▤</span> Knowledge</button>
+              <button class="sidebar-item" data-view="reader"><span aria-hidden="true">▧</span> PDF Reader</button>
+              <button class="sidebar-item" data-view="board"><span aria-hidden="true">⌘</span> Study Workspace</button>
+              <button class="sidebar-item" data-view="research"><span aria-hidden="true">◇</span> Research</button>
+              <div class="sidebar-bottom"><span class="avatar">P</span><span>Demo workspace<small>Changes reset on refresh</small></span></div>
+            </nav>
+            <section class="demo-panel dashboard-panel" id="demo-dashboard" role="tabpanel" aria-labelledby="tab-dashboard" tabindex="0" hidden></section>
             <section class="demo-panel knowledge-panel" id="demo-knowledge" role="tabpanel" aria-labelledby="tab-knowledge" tabindex="0">
-              <div class="note-list"><span class="small-label">YOUR NOTES</span><div class="note-list-item selected"><strong>Eigenvectors</strong><small>Definition · Chapter 4</small></div><div class="note-list-item"><strong>Diagonalization</strong><small>Theorem · Chapter 4</small></div><div class="note-list-item"><strong>Change of basis</strong><small>Method · Chapter 3</small></div><div class="note-list-item"><strong>Inner products</strong><small>Definition · Chapter 5</small></div><div class="list-footer">Linear algebra <span>12 notes</span></div></div>
-              <div class="note-content"><div class="note-breadcrumb">Knowledge <span>/</span> Linear algebra <span>/</span> Chapter 4</div><span class="tag lavender">DEFINITION</span><h2>Eigenvectors</h2><p>A nonzero vector <i>v</i> is an eigenvector of a linear map <i>A</i> if</p><div class="math-display">Av = λv.</div><p>The transformation scales this vector, keeping it on the same line.</p><div class="note-link"><span aria-hidden="true">↗</span><div><strong>Connected to Diagonalization</strong><span>How a basis of eigenvectors simplifies a linear map.</span></div></div><div class="review-strip"><div><span class="tag mint">REVIEW</span><strong>Keep this idea with you.</strong></div><span>3 cards due</span></div></div>
+              <div class="note-content"><span class="tag lavender">DEFINITION</span><h2>Eigenvectors</h2><p>A nonzero vector v is an eigenvector of a linear map A if</p><div class="math-display">Av = λv.</div><p>Enable JavaScript to explore the interactive sample workspace.</p></div>
             </section>
-            <section class="demo-panel reader-panel" id="demo-reader" role="tabpanel" aria-labelledby="tab-reader" tabindex="0" hidden>
-              <div class="pdf-area"><div class="pdf-toolbar"><span>Linear algebra notes</span><span>4 / 12 · 100%</span></div><div class="sample-page"><span class="paper-running">LINEAR ALGEBRA · SAMPLE NOTES</span><h2>Eigenvalues and eigenvectors</h2><p>Let <i>V</i> be a finite-dimensional vector space and let <i>A : V → V</i> be linear.</p><p><strong>Definition.</strong> A nonzero vector <i>v</i> is an eigenvector if <mark>Av = λv for some scalar λ.</mark></p><div class="math-display">Av = λv</div><p>The scalar λ is called the corresponding eigenvalue. This relation describes a line preserved by the map.</p><span class="paper-page">4</span></div></div>
-              <aside class="excerpt-sidebar"><span class="small-label">ANNOTATIONS</span><div class="excerpt-card"><span class="tag mint">PAGE 4</span><blockquote>Av = λv for some scalar λ.</blockquote><p>Connect the definition to the diagonalization theorem.</p><span class="source-pill">Linked to Eigenvectors</span></div><p class="demo-helper">Keep the passage.<br>Keep its place.</p></aside>
-            </section>
-            <section class="demo-panel board-panel" id="demo-board" role="tabpanel" aria-labelledby="tab-board" tabindex="0" hidden>
-              <div class="board-heading"><span class="small-label">CHAPTER 4 · STUDY WORKSPACE</span><span>100%</span></div>
-              <svg class="board-lines" viewBox="0 0 800 480" preserveAspectRatio="none" aria-hidden="true"><path d="M225 175 C345 175 330 345 450 345"/><path d="M225 175 C350 175 340 145 510 145"/></svg>
-              <article class="board-card source-card"><span class="tag mint">PDF EXCERPT · PAGE 4</span><h3>A preserved line</h3><div class="math-display">Av = λv</div><p>A passage from the source, kept alongside your thinking.</p><span class="source-pill">Linear algebra notes · p. 4</span></article>
-              <article class="board-card theorem-card"><span class="tag lavender">KNOWLEDGE</span><h3>Diagonalization</h3><p>A basis of eigenvectors turns a linear map into a diagonal matrix.</p></article>
-              <article class="board-card question-card"><span class="tag rose">QUESTION</span><h3>What if eigenvalues repeat?</h3><p>Try an example. Check the eigenspace dimension.</p></article>
-            </section>
+            <section class="demo-panel reader-panel" id="demo-reader" role="tabpanel" aria-labelledby="tab-reader" tabindex="0" hidden></section>
+            <section class="demo-panel board-panel" id="demo-board" role="tabpanel" aria-labelledby="tab-board" tabindex="0" hidden></section>
+            <section class="demo-panel research-panel" id="demo-research" role="tabpanel" aria-labelledby="tab-research" tabindex="0" hidden></section>
           </div>
+          <dialog class="workspace-review" id="workspace-review" aria-labelledby="workspace-review-title"><h2 id="workspace-review-title">Chapter review</h2></dialog>
         </div>
-        <p class="demo-caption">Explore the views above. Illustrative workspace with sample content.</p>
+        <div class="demo-footer"><p class="demo-caption">Try a note, follow a link, or start a review. Sample data only; changes stay in this page until refresh.</p><button class="demo-reset" id="reset-workspace">Reset demo</button></div>
+        <p class="workspace-status" id="workspace-status" role="status" aria-live="polite">Try selecting another note.</p>
       </div>
       <div class="capabilities" aria-label="Workspace capabilities"><span>Markdown &amp; LaTeX</span><span>PDF annotations</span><span>Connected knowledge</span><span>Spaced repetition</span><span>Local workspace</span></div>
     </section>
