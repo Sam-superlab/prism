@@ -2,39 +2,35 @@
 
 [English](./README.md) | 简体中文
 
-**Dating a paper. 今天的心动对象，可能在 arXiv。**
-
 PRISM 是一个面向数学学习与学术研究的本地工作空间。在这里，你可以发现论文、读 PDF、写 Markdown 与 LaTeX 笔记、用间隔复习记住重要内容，再把摘录、证明尝试和结果连回研究问题。
-
-毕竟，收藏夹里的论文不会自己读完。心动之后，还是要认真相处的。
 
 当前版本 **0.3.10** 支持 Apple 芯片 Mac、Intel Mac 和 Windows x64，三个平台均支持应用内更新。
 
 [下载 Apple 芯片版](https://github.com/Sam-superlab/prism/releases/download/v0.3.10/PRISM-macOS-arm64.zip) · [下载 Intel Mac 版](https://github.com/Sam-superlab/prism/releases/download/v0.3.10/PRISM-macOS-x64.zip) · [下载 Windows 版](https://github.com/Sam-superlab/prism/releases/download/v0.3.10/PRISM-Windows-x64.zip) · [更新说明](https://github.com/Sam-superlab/prism/releases/tag/v0.3.10) · [官网](https://sam-superlab.github.io/prism/)
 
-## Dating a paper · 和论文约个会
+## Discover · 发现论文
 
-打开 **Discover → For You**，逐篇看看今天与你研究方向匹配的论文。标题、作者、摘要和 **Why this paper** 推荐理由放在一起，先了解一下，再决定要不要继续。
+打开 **Discover → For You**，逐篇浏览与你研究方向匹配的论文，同时查看标题、作者、摘要和 **Why this paper** 推荐理由。
 
-| 按钮 | 这次约会怎么说 |
+某种意义上，也算是在 dating a paper。
+
+| 按钮 | 功能 |
 | --- | --- |
-| **Interested** | 有点意思，让 PRISM 更了解你的研究兴趣。 |
-| **Like** | 这篇对胃口，记进喜欢的论文里。 |
-| **Save** | 先留下，之后到 Explore 继续读。 |
-| **Not interested** | 方向不太合适，给推荐一个反馈。 |
-| **Skip** | 今天先路过。论文不会因此伤心。 |
+| **Interested** | 标记感兴趣，帮助调整后续推荐。 |
+| **Like** | 加入喜欢的论文列表。 |
+| **Save** | 保存论文，之后在 Explore 中查看。 |
+| **Not interested** | 标记不感兴趣，反馈研究偏好。 |
+| **Skip** | 跳过当前论文。 |
 
 一轮看完，如果还有下一轮可看，就点 **Review more**。也可以直接 **Link to research**，把论文关联到正在推进的研究问题。
 
 关注或减少某些关键词、调整 arXiv 订阅方向，都能帮助后续推荐；活跃项目以及关联的笔记和论文也会提供线索。Saved、Interested 和 Liked 里的论文可以整理进本地文件夹，回到 Research 时按标题或文件夹找到它们。
 
-遇到对的那篇，就接着读、记、研究。
-
 ## 安装
 
 ### macOS
 
-需要 **macOS 13.5 或更新版本**。不确定该下哪个？到 **苹果菜单 → 关于本机** 查看芯片或处理器。
+需要 **macOS 13.5 或更新版本**。到 **苹果菜单 → 关于本机** 查看芯片或处理器，选择对应的安装包。
 
 1. Apple 芯片下载 `PRISM-macOS-arm64.zip`；Intel 下载 `PRISM-macOS-x64.zip`。
 2. 解压，把 `PRISM.app` 移到 **应用程序**，然后打开。
@@ -63,7 +59,7 @@ Windows 从 0.2.6 起支持应用内更新。如果还在使用 0.2.5，请关�
 
 </details>
 
-## 第一次见面，让 Pip 带路
+## 入门引导
 
 Pip 会帮你按名称选择学科和 arXiv 研究领域，再打开第一轮论文。引导支持英语、简体中文和日语。
 
@@ -71,7 +67,7 @@ Knowledge、Practice 和 Research 首次打开时各有一段简短引导。可�
 
 Dashboard 的入门清单会带你创建笔记、制作复习卡，再完成第一次复习。示例内容在点击 **Keep this example** 之前只作临时演示。
 
-## Editors · 文字和公式，都有地方放
+## Editors · 编辑器
 
 在侧边栏打开 **Editors**，选择 **LaTeX editor** 或 **Markdown editor**。
 
@@ -81,25 +77,23 @@ Visual 和 Code 编辑同一份 TeX 源码。Visual 支持标题、强调、公�
 
 - **Ω 公式工具栏**：搜索符号、插入公式模板，或用矩阵工具搭好结构。
 - **快捷键**：点击键盘图标查看格式、查找替换、数学输入等操作。Mac 用 **Control+M / Control+Shift+M** 插入数学内容，用 **Command+S** 保存独立文档；Windows 使用对应的 Control 快捷键。
-- **关闭时自己决定**：可以保存并关闭、不保存、保留恢复副本后关闭，或继续编辑。**Don’t Save** 只丢弃这个窗口尚未保存的草稿，不影响已保存的文档和其他恢复副本。
+- **关闭与草稿恢复**：可以保存并关闭、不保存、保留恢复副本后关闭，或继续编辑。**Don’t Save** 只丢弃这个窗口尚未保存的草稿，不影响已保存的文档和其他恢复副本。
 
 **Mac 本地编译需要另行安装 TeX Live 或 MacTeX，并提供 pdfLaTeX 或 XeLaTeX。** Windows 当前支持本地编辑及 TeX/BibTeX 导出，未随应用附带编译器；具体状态可在编辑器内查看。
 
-### Markdown：少按一下，也挺好
+### Markdown
 
 支持 Markdown 与 LaTeX 数学内容。输入 `$` 时会自动配对，光标留在中间；选中文字后，也可以直接包上定界符。
 
 输入 `[[` 或点击链接图标，可以选择 Knowledge 笔记、Research 记录、PDF 页码或批注。目标处的 **Backlinks** 会显示哪些内容引用了它。
 
-## Study Workspace · 把脑内连线搬到桌上
+## Study Workspace · 学习画布
 
-从侧边栏或 PDF 工具栏里的紧凑按钮打开 **Study Workspace**，在 PDF 旁移动、整理和连接笔记与摘录。加入选中的原文时，会保留原页和批注链接，想到哪里，也找得回出处。
+从侧边栏或 PDF 工具栏里的紧凑按钮打开 **Study Workspace**，在 PDF 旁移动、整理和连接笔记与摘录。加入选中的原文时，会保留原页和批注链接，方便回查出处。
 
 LaTeX 项目与学习画布保存在本地，更新应用时保留。LaTeX 源码可单独导出。旧版数据导出格式覆盖 Knowledge 与文献，不包含独立学习画布；需要使用这种导出格式时，请先把画布笔记存入 Knowledge。
 
 ## Knowledge、复习与研究计划
-
-读过，不一定记得。PRISM 帮你把“我好像看过”推进到“我能讲出来”。
 
 - **Knowledge**：按学科、章节整理 Markdown 与 LaTeX 笔记，关联练习、论文原页、批注和研究记录。
 - **复习卡**：手动制作定义、命题、假设或证明卡；从笔记直接进入对应到期卡片的复习。
@@ -111,7 +105,7 @@ LaTeX 项目与学习画布保存在本地，更新应用时保留。LaTeX 源�
 
 项目可以添加 References，并在编辑器中插入引用。已有 Zotero 文献库可以通过 **Library → Import bibliography** 导入 Zotero RDF 导出文件。
 
-## Library 与 PDF Reader · 收藏之后，真的读一下
+## Library 与 PDF Reader · 文献与阅读
 
 **Library** 支持整理文献集合，将列表、详情和附件并排查看。点击 **Title / Authors / Year** 排序，拖动分隔条调整宽度，或隐藏详情面板；布局选择会在本机记住。
 
@@ -119,7 +113,7 @@ LaTeX 项目与学习画布保存在本地，更新应用时保留。LaTeX 源�
 
 选择已保存的高亮或页码笔记，点击 **Create Knowledge note**，新笔记会链接到具体论文版本、页码和批注。arXiv 批注保存在创建它的设备上；其他设备仍可打开链接中的论文版本和页码，这不代表批注会自动跨设备同步。
 
-## 留点自己的风格
+## 外观与标签
 
 在 **Settings → Appearance** 里选择 **Prism、Linen、Grove、Slate、Dusk** 配色，搭配浅色、深色或跟随系统。强调色、字体、减少动画与对比度设置也可以继续调整。
 
