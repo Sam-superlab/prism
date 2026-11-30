@@ -1,118 +1,102 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="PRISM is a local workspace for mathematical notes, spaced repetition, PDF annotation, and academic research.">
-    <meta name="theme-color" content="#10172b">
-    <meta name="prism-repository" content="https://github.com/Sam-superlab/prism">
-    <meta name="prism-release-tag" content="v0.3.10">
-    <meta name="prism-macos-release-tag" content="v0.3.10">
-    <title>PRISM · Local workspace for mathematics and research</title>
-    <link rel="icon" href="./prism-mark.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./styles.css">
-    <script src="./links.js" defer></script>
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="wrap header-content">
-        <a class="wordmark" href="./" aria-label="PRISM home">
-          <img src="./prism-mark.svg" width="32" height="32" alt="">
-          PRISM
-        </a>
-        <nav aria-label="Main navigation">
-          <a href="#workspace">Workspace</a>
-          <a href="#download">Download</a>
-        </nav>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Read papers, connect ideas, write mathematics, and review what matters. PRISM is your local workspace for learning and research.">
+  <meta name="theme-color" content="#111218">
+  <meta name="prism-repository" content="https://github.com/Sam-superlab/prism">
+  <meta name="prism-release-tag" content="v0.3.10">
+  <meta name="prism-macos-release-tag" content="v0.3.10">
+  <meta property="og:title" content="PRISM · Your research, in a new light.">
+  <meta property="og:description" content="Papers, notes, proofs, and practice. One local workspace for learning and research.">
+  <meta property="og:type" content="website">
+  <title>PRISM · Your research, in a new light.</title>
+  <link rel="icon" href="./prism-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./links.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-content">
+      <a class="wordmark" href="./" aria-label="PRISM home"><img src="./prism-mark.svg" width="30" height="30" alt="">PRISM</a>
+      <nav aria-label="Main navigation"><a href="#workspace">Workspace</a><a href="#discover">Discover</a><a class="nav-download" href="#download">Get PRISM</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <a class="version-pill" href="https://github.com/Sam-superlab/prism/releases/tag/v0.3.10"><span>WHAT'S NEW</span> Meet PRISM 0.3.10</a>
+        <h1 id="hero-title">Your research,<br><span>in a new light.</span></h1>
+        <p class="lede">Papers, notes, proofs, and practice. <br>One local workspace to turn what you read into what you understand.</p>
+        <div class="actions"><a class="button primary" href="#download">Download PRISM</a><a class="button secondary" href="#workspace">Explore the workspace</a></div>
+        <p class="platform">Free desktop preview <span>·</span> macOS &amp; Windows <span>·</span> Local by default</p>
       </div>
-    </header>
-
-    <main>
-      <section class="hero wrap" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">PERSONAL STUDY AND RESEARCH</p>
-          <h1 id="hero-title">PRISM</h1>
-          <p class="lede">Read and annotate papers, turn mathematical notes into review cards, and connect the evidence to your research questions.</p>
-          <div class="actions">
-            <a class="button primary" href="#download">Get PRISM <span aria-hidden="true">↓</span></a>
-            <a class="button secondary" href="#workspace">Explore the workspace</a>
+      <div class="showcase" id="workspace">
+        <div class="demo-tabs" role="tablist" aria-label="Explore a sample workspace">
+          <button id="tab-knowledge" role="tab" aria-selected="true" aria-controls="demo-knowledge" tabindex="0" data-demo="knowledge">Knowledge</button>
+          <button id="tab-reader" role="tab" aria-selected="false" aria-controls="demo-reader" tabindex="-1" data-demo="reader">PDF Reader</button>
+          <button id="tab-board" role="tab" aria-selected="false" aria-controls="demo-board" tabindex="-1" data-demo="board">Study Workspace</button>
+        </div>
+        <div class="app-window">
+          <div class="app-chrome"><span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Linear algebra</span><span class="chrome-label">PRISM</span></div>
+          <div class="app-layout">
+            <aside class="app-sidebar" aria-label="Illustrated sidebar">
+              <div class="mini-brand"><img src="./prism-mark.svg" width="25" height="25" alt=""> My workspace</div>
+              <span class="sidebar-item"><span aria-hidden="true">◷</span> Dashboard</span>
+              <span class="sidebar-item demo-nav active" data-nav="knowledge"><span aria-hidden="true">▤</span> Knowledge</span>
+              <span class="sidebar-item demo-nav" data-nav="reader"><span aria-hidden="true">▧</span> PDF Reader</span>
+              <span class="sidebar-item demo-nav" data-nav="board"><span aria-hidden="true">⌘</span> Study Workspace</span>
+              <span class="sidebar-item"><span aria-hidden="true">◇</span> Research</span>
+              <div class="sidebar-bottom"><span class="avatar">P</span><span>Personal workspace<small>Saved on this device</small></span></div>
+            </aside>
+            <section class="demo-panel knowledge-panel" id="demo-knowledge" role="tabpanel" aria-labelledby="tab-knowledge" tabindex="0">
+              <div class="note-list"><span class="small-label">YOUR NOTES</span><div class="note-list-item selected"><strong>Eigenvectors</strong><small>Definition · Chapter 4</small></div><div class="note-list-item"><strong>Diagonalization</strong><small>Theorem · Chapter 4</small></div><div class="note-list-item"><strong>Change of basis</strong><small>Method · Chapter 3</small></div><div class="note-list-item"><strong>Inner products</strong><small>Definition · Chapter 5</small></div><div class="list-footer">Linear algebra <span>12 notes</span></div></div>
+              <div class="note-content"><div class="note-breadcrumb">Knowledge <span>/</span> Linear algebra <span>/</span> Chapter 4</div><span class="tag lavender">DEFINITION</span><h2>Eigenvectors</h2><p>A nonzero vector <i>v</i> is an eigenvector of a linear map <i>A</i> if</p><div class="math-display">Av = λv.</div><p>The transformation scales this vector, keeping it on the same line.</p><div class="note-link"><span aria-hidden="true">↗</span><div><strong>Connected to Diagonalization</strong><span>How a basis of eigenvectors simplifies a linear map.</span></div></div><div class="review-strip"><div><span class="tag mint">REVIEW</span><strong>Keep this idea with you.</strong></div><span>3 cards due</span></div></div>
+            </section>
+            <section class="demo-panel reader-panel" id="demo-reader" role="tabpanel" aria-labelledby="tab-reader" tabindex="0" hidden>
+              <div class="pdf-area"><div class="pdf-toolbar"><span>Linear algebra notes</span><span>4 / 12 · 100%</span></div><div class="sample-page"><span class="paper-running">LINEAR ALGEBRA · SAMPLE NOTES</span><h2>Eigenvalues and eigenvectors</h2><p>Let <i>V</i> be a finite-dimensional vector space and let <i>A : V → V</i> be linear.</p><p><strong>Definition.</strong> A nonzero vector <i>v</i> is an eigenvector if <mark>Av = λv for some scalar λ.</mark></p><div class="math-display">Av = λv</div><p>The scalar λ is called the corresponding eigenvalue. This relation describes a line preserved by the map.</p><span class="paper-page">4</span></div></div>
+              <aside class="excerpt-sidebar"><span class="small-label">ANNOTATIONS</span><div class="excerpt-card"><span class="tag mint">PAGE 4</span><blockquote>Av = λv for some scalar λ.</blockquote><p>Connect the definition to the diagonalization theorem.</p><span class="source-pill">Linked to Eigenvectors</span></div><p class="demo-helper">Keep the passage.<br>Keep its place.</p></aside>
+            </section>
+            <section class="demo-panel board-panel" id="demo-board" role="tabpanel" aria-labelledby="tab-board" tabindex="0" hidden>
+              <div class="board-heading"><span class="small-label">CHAPTER 4 · STUDY WORKSPACE</span><span>100%</span></div>
+              <svg class="board-lines" viewBox="0 0 800 480" preserveAspectRatio="none" aria-hidden="true"><path d="M225 175 C345 175 330 345 450 345"/><path d="M225 175 C350 175 340 145 510 145"/></svg>
+              <article class="board-card source-card"><span class="tag mint">PDF EXCERPT · PAGE 4</span><h3>A preserved line</h3><div class="math-display">Av = λv</div><p>A passage from the source, kept alongside your thinking.</p><span class="source-pill">Linear algebra notes · p. 4</span></article>
+              <article class="board-card theorem-card"><span class="tag lavender">KNOWLEDGE</span><h3>Diagonalization</h3><p>A basis of eigenvectors turns a linear map into a diagonal matrix.</p></article>
+              <article class="board-card question-card"><span class="tag rose">QUESTION</span><h3>What if eigenvalues repeat?</h3><p>Try an example. Check the eigenspace dimension.</p></article>
+            </section>
           </div>
-          <p class="platform">Free desktop preview · Workspace data stays on your device</p>
         </div>
-
-        <figure class="preview" aria-label="Illustrated PRISM workspace with sample content">
-          <div class="preview-chrome">
-            <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <span>PRISM</span>
-            <span class="preview-label">SAMPLE WORKSPACE</span>
-          </div>
-          <div class="preview-body">
-            <div class="preview-heading">
-              <span class="preview-kicker">KNOWLEDGE</span>
-              <h2>Abstract Algebra</h2>
-              <p>Chapter 2 · Groups and subgroups</p>
-            </div>
-            <div class="preview-note">
-              <span class="note-badge">DEFINITION</span>
-              <h3>Subgroup</h3>
-              <p>A subgroup <i>H</i> of a group <i>G</i> is a subset that forms a group under the operation of <i>G</i>.</p>
-              <div class="formula"><i>H</i> ≤ <i>G</i></div>
-            </div>
-            <div class="preview-review">
-              <span class="review-icon" aria-hidden="true">↻</span>
-              <div><strong>Chapter review</strong><small>3 cards due</small></div>
-              <span class="review-action" aria-hidden="true">Start review <span>→</span></span>
-            </div>
-          </div>
-        </figure>
-      </section>
-
-      <section id="workspace" class="features wrap" aria-labelledby="workspace-title">
-        <div class="section-intro">
-          <p class="eyebrow">THE WORKSPACE</p>
-          <h2 id="workspace-title">Read, study, and build on what you find.</h2>
-        </div>
-        <div class="feature-grid">
-          <article class="feature">
-            <h3>Study by chapter</h3>
-            <p>Write Markdown notes and edit LaTeX in connected Visual and Code views. Organize knowledge by subject and chapter, and make review cards. Use spaced repetition to review a chapter or a range, and export selected notes as a PDF.</p>
-          </article>
-          <article class="feature">
-            <h3>Read and annotate papers</h3>
-            <p>Find and save papers from arXiv, or add your own PDFs. Highlight a passage, turn it into Knowledge or place it in a study workspace beside the PDF, and jump back to the exact page and annotation.</p>
-          </article>
-          <article class="feature">
-            <h3>Follow a research question</h3>
-            <p>Link papers, proof attempts, and results to a research question. Trace related material in Workspace Graph and bring your next action into Dashboard.</p>
-          </article>
-        </div>
-      </section>
-
-      <section id="download" class="download wrap" aria-labelledby="download-title">
-        <div class="download-copy">
-          <p class="eyebrow">FREE DESKTOP PREVIEW</p>
-          <h2 id="download-title">Download PRISM.</h2>
-          <p>Version 0.3.10 for Apple silicon Macs, Intel Macs and Windows x64. Check for updates inside PRISM on each platform.</p>
-          <p>Edit formulas in place, insert math from a searchable toolkit, and find editor shortcuts from the keyboard icon. LaTeX compilation uses a local TeX installation on macOS.</p>
-          <p>The preview uses an ad-hoc signature. If macOS asks for first-launch approval, follow the install guide for <strong>Open Anyway</strong> in <strong>System Settings → Privacy &amp; Security</strong>.</p>
-        </div>
-        <div class="download-actions">
-          <a class="button primary" href="#download" data-github-link="download" hidden>Download for Apple silicon <span aria-hidden="true">↓</span></a>
-          <a class="button secondary" href="#download" data-github-link="macIntel" hidden>Download for Intel Mac <span aria-hidden="true">↓</span></a>
-          <a class="button secondary" href="#download" data-github-link="windows" hidden>Download for Windows <span aria-hidden="true">↓</span></a>
-          <a class="release-link" href="#download" data-github-link="install" hidden>Install guide <span aria-hidden="true">↗</span></a>
-          <a class="release-link" href="#download" data-github-link="releases" hidden>Release notes <span aria-hidden="true">↗</span></a>
-          <p class="preview-note-text" data-local-preview>Downloads are available through GitHub Releases once this site is published.</p>
-        </div>
-      </section>
-    </main>
-
-    <footer class="wrap footer-content">
-      <a class="wordmark" href="./" aria-label="PRISM home">
-        <img src="./prism-mark.svg" width="27" height="27" alt="">
-        PRISM
-      </a>
-      <p>Personal Research, Intelligence &amp; Self-Management</p>
-    </footer>
-  </body>
+        <p class="demo-caption">Explore the views above. Illustrative workspace with sample content.</p>
+      </div>
+      <div class="capabilities" aria-label="Workspace capabilities"><span>Markdown &amp; LaTeX</span><span>PDF annotations</span><span>Connected knowledge</span><span>Spaced repetition</span><span>Local workspace</span></div>
+    </section>
+    <section class="features wrap" aria-labelledby="features-title">
+      <div class="section-intro reveal"><p class="eyebrow">ONE CONNECTED WORKSPACE</p><h2 id="features-title">Keep the whole<br>thought together.</h2><p>From the passage that caught your eye to the proof you finally understand.</p></div>
+      <div class="feature-grid">
+        <article class="feature feature-reading reveal"><div class="feature-copy"><span class="feature-icon mint-text" aria-hidden="true">▧</span><h3>Read with context.</h3><p>Highlight a passage, turn it into a note, and return to the exact source page. Arrange your excerpts and ideas together in Study Workspace.</p></div><div class="reading-illustration" aria-hidden="true"><div class="paper-snippet"><span>FROM THE SOURCE</span><div class="snippet-line"></div><div class="snippet-line short"></div><div class="highlight-line">A line preserved by the map.</div><div class="snippet-line"></div></div><div class="excerpt-connection"></div><div class="linked-snippet"><span class="tag mint">YOUR KNOWLEDGE</span><strong>Eigenvectors</strong><span>Source attached · Page 4</span></div></div></article>
+        <article class="feature feature-review reveal"><div class="feature-copy"><span class="feature-icon lavender-text" aria-hidden="true">↻</span><h3>Make it stay.</h3><p>Create definition, theorem, and proof cards. Review with spaced repetition, and plan multiple review rounds before an exam.</p></div><div class="sample-review"><div class="review-card-top"><span class="tag lavender">DEFINITION</span><span>Sample card</span></div><h4>What makes a vector an eigenvector?</h4><p id="review-answer" hidden>A nonzero vector v satisfying Av = λv for some scalar λ.</p><button class="small-button" id="reveal-answer" aria-expanded="false" aria-controls="review-answer">Reveal answer</button></div></article>
+        <article class="feature feature-editor reveal"><div class="feature-copy"><span class="feature-icon blue-text" aria-hidden="true">∑</span><h3>Write mathematics your way.</h3><p>Edit the same LaTeX source in Visual and Code views. Keep symbols, formula templates, and keyboard shortcuts close at hand.</p></div><div class="editor-illustration" aria-hidden="true"><div class="editor-mode"><span>Code</span><span class="selected">Visual</span></div><span class="editor-heading">A useful perspective</span><div class="math-display">A = PDP<sup>−1</sup></div><span class="editor-formula-label">Edit formulas in place</span></div></article>
+        <article class="feature feature-research reveal"><div class="feature-copy"><span class="feature-icon rose-text" aria-hidden="true">◇</span><h3>Give the next step a place.</h3><p>Link papers, proof attempts, and results to a research question. Explore their connections and confirm next steps from your weekly recap.</p></div><div class="research-illustration" aria-hidden="true"><div class="research-row"><span class="research-dot"></span><span>Research question</span><span>Open</span></div><div class="research-branch"><span>Related paper</span><span>Proof attempt</span><span>Next action</span></div><div class="recap-label">Your records, connected.</div></div></article>
+      </div>
+    </section>
+    <section class="discover-section wrap" id="discover" aria-labelledby="discover-title">
+      <div class="discover-copy reveal"><p class="eyebrow">DISCOVER</p><h2 id="discover-title">Find papers worth <br>your attention.</h2><p>Browse a daily queue shaped by your research interests. See why a paper was recommended, save it for later, or connect it to a question you're working on.</p><p class="quiet-aside">In a way, you're dating a paper.</p><a class="text-link" href="https://github.com/Sam-superlab/prism/blob/main/README.md">Explore the features</a></div>
+      <div class="paper-demo reveal"><div class="paper-stack" aria-hidden="true"></div><article class="discover-paper"><div class="paper-demo-top"><span class="tag lavender">SAMPLE PAPER</span><span class="sample-label">TRY IT BELOW</span></div><h3 id="paper-demo-title">Spectral methods for graph partitioning</h3><p id="paper-demo-abstract">Explore how the eigenvalues of a graph Laplacian reveal structure, connectivity, and useful ways to divide a network.</p><div class="why-paper"><span>WHY THIS PAPER</span><p id="paper-demo-reason">Connects your interest in eigenvectors with a concrete application.</p></div><div class="paper-decisions"><button data-paper-action="interested">Interested</button><button data-paper-action="save">Save</button><button data-paper-action="skip">Skip</button></div><p class="paper-demo-status" role="status" aria-live="polite">Illustrative titles. Try a response; nothing is saved or sent.</p></article></div>
+    </section>
+    <section class="local-section wrap reveal" aria-labelledby="local-title"><div class="local-mark" aria-hidden="true"><img src="./prism-mark.svg" width="52" height="52" alt=""></div><div><p class="eyebrow">YOUR WORK, YOUR DEVICE</p><h2 id="local-title">Room to think. Close to home.</h2><p>Notes, attachments, annotations, and review history live in your local workspace, separate from the app. Updating PRISM keeps them in place. Paper discovery and downloads use the internet.</p></div><span class="local-badge">Local by default</span></section>
+    <section class="download wrap reveal" id="download" aria-labelledby="download-title">
+      <div class="download-copy"><p class="eyebrow">START YOUR WORKSPACE</p><h2 id="download-title">A fresh perspective.<br>A place to begin.</h2><p>PRISM 0.3.10 · Free desktop preview</p></div>
+      <div class="download-grid">
+        <a class="download-option" href="https://github.com/Sam-superlab/prism/releases/download/v0.3.10/PRISM-macOS-arm64.zip" data-github-link="download"><span class="os-icon" aria-hidden="true">⌘</span><strong>Apple silicon</strong><span>macOS 13.5+ · M-series</span><span class="download-label">Download for Mac</span></a>
+        <a class="download-option" href="https://github.com/Sam-superlab/prism/releases/download/v0.3.10/PRISM-macOS-x64.zip" data-github-link="macIntel"><span class="os-icon" aria-hidden="true">⌘</span><strong>Intel Mac</strong><span>macOS 13.5+ · Intel</span><span class="download-label">Download for Mac</span></a>
+        <a class="download-option" href="https://github.com/Sam-superlab/prism/releases/download/v0.3.10/PRISM-Windows-x64.zip" data-github-link="windows"><span class="os-icon" aria-hidden="true">⊞</span><strong>Windows</strong><span>Windows 10 / 11 · x64</span><span class="download-label">Download for Windows</span></a>
+      </div>
+      <div class="install-info"><p>Mac preview is ad-hoc signed and not notarized; Windows preview is unsigned. See the install guide for first-launch instructions. Local LaTeX compilation on Mac requires TeX Live or MacTeX; Windows includes editing and source export.</p><div><a class="text-link" href="https://github.com/Sam-superlab/prism/blob/main/README.md#install" data-github-link="install">Install guide</a><a class="text-link" href="https://github.com/Sam-superlab/prism/releases/tag/v0.3.10" data-github-link="releases">Release notes</a></div></div>
+    </section>
+  </main>
+  <footer class="wrap footer-content"><div><a class="wordmark" href="./" aria-label="PRISM home"><img src="./prism-mark.svg" width="27" height="27" alt="">PRISM</a><p>A local workspace for learning and research.</p></div><nav aria-label="Footer"><a href="https://github.com/Sam-superlab/prism">GitHub</a><a href="https://github.com/Sam-superlab/prism/blob/main/README.md">Documentation</a><a href="https://github.com/Sam-superlab/prism/blob/main/README.zh-CN.md" lang="zh-CN">简体中文指南</a></nav></footer>
+</body>
 </html>
