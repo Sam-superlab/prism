@@ -1,5 +1,7 @@
 # PRISM
 
+English | [简体中文](./README.zh-CN.md)
+
 PRISM is a local workspace for mathematics and academic research. Write Markdown and LaTeX notes, review them with spaced repetition, and read or annotate PDFs from arXiv and your own Library. Connect notes, source excerpts, proof attempts, and results to research questions, then bring next actions into Dashboard.
 
 Version 0.3.10 is available for Apple silicon Macs, Intel Macs and Windows x64, with in-app update support on all three platforms.
